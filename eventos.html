@@ -27,6 +27,34 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap"
         rel="stylesheet"/>
   <link rel="stylesheet" href="style.css"/>
+  <style>✏️ lacuna CSS #3 — seção de vídeo e eventos
+.video-section {
+  padding: 80px 24px;
+  background: var(--vinho);
+}
+.video-section h2 { text-align: center; font-size: 2rem; color: var(--dourado); margin-bottom: 8px }
+
+/* ✏️ COMPLETE: wrapper responsivo para o iframe */
+.video-wrapper {
+  max-width: ________;        /* largura máxima do vídeo */
+  margin: ________;           /* centraliza horizontalmente */
+  aspect-ratio: ________;     /* proporção 16:9 */
+  overflow: hidden;
+  border-radius: var(--raio);
+  border: 1px solid var(--borda);
+}
+.video-wrapper iframe {
+  width: ________;            /* ocupa todo o wrapper */
+  height: ________;
+  border: none;
+}
+
+/* ✏️ COMPLETE: grid de cards de eventos */
+.eventos-grid {
+  display: ________;
+  grid-template-columns: ________; /* 3 colunas iguais ou auto-fit */
+  gap: ________;
+}</style>
 </head>
 <body>
 
@@ -52,14 +80,7 @@
       </div>
     </section>
 
-    <!-- ════════════════════════════════════════════════════
-         ✏️ SUA TAREFA: complete a seção de vídeo abaixo.
-         1. Escolha um vídeo no YouTube (pode ser de restaurante,
-            gastronomia italiana, ambiente etc.)
-         2. Copie o ID do vídeo da URL (ex: youtube.com/watch?v=XXXX)
-         3. Crie o wrapper responsivo e adicione o iframe
-         4. Adicione os atributos corretos: title, loading, allowfullscreen
-         ════════════════════════════════════════════════════ -->
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/kFizx-7qync?si=GpYsG9mxg7g1ar3S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     <section class="video-section">
       <div class="container">
         <h2>Conheça nosso ambiente</h2>
